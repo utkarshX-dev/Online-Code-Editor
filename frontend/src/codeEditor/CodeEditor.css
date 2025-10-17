@@ -1,0 +1,25 @@
+.editor-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.monaco-editor {
+  height: 400px; /* Important: Monaco needs fixed height */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.run-button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #1e40af; /* Blue */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.run-button:hover {
+  background-color: #1e3a8a;
+}
